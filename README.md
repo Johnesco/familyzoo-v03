@@ -9,7 +9,8 @@ Step 3 of sixteen in the [Family Zoo](https://github.com/Johnesco/familyzoo) tut
 - `scenery` blocks taking without any refusal message of your own
 - Several scenery things sharing one room
 - Writing descriptions that reward a second look
-- `aka` on scenery so EXAMINE FENCE and EXAMINE IRON FENCE both work
+- `aka` on scenery, on the `create` line, so EXAMINE FENCE and EXAMINE IRON FENCE both work
+- `plural` for things named as many, and `plural of <its singular>` when the plural cannot be worked out (`rope perches`)
 
 ## The source
 
